@@ -1,2 +1,16 @@
-# PRODIGY_WD_05
-A simple Weather App built using HTML, CSS, and JavaScript that allows users to search for real-time weather information by city name. The app fetches weather data from an API and displays temperature, weather conditions, humidity, and wind speed in a clean and user-friendly interface.
+## Weather App 
+A simple and responsive Weather App built using HTML, CSS, and JavaScript.
+
+## Features
+* Search weather by city name
+* Real-time weather data
+* Temperature display
+* Weather condition icons
+* Humidity and wind speed information
+* Responsive user interface
+
+## Technologies Used
+* HTML
+* CSS
+* JavaScript
+* Weather API
